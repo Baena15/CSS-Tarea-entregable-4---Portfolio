@@ -1,0 +1,77 @@
+// ============================================
+// VARIABLES - Adam Keyes Portfolio
+// ============================================
+
+// Colors
+$color-black: #151515;
+$color-dark-gray: #242424;
+$color-medium-gray: #d9d9d9;
+$color-white: #ffffff;
+$color-accent: #4ee1a0;
+
+// Typography
+$font-primary: 'Space Grotesk', sans-serif;
+
+// Font Weights
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Font Sizes - Mobile First
+$font-size-xs: 0.875rem;    // 14px
+$font-size-sm: 1rem;        // 16px
+$font-size-base: 1.125rem;  // 18px
+$font-size-md: 1.5rem;      // 24px
+$font-size-lg: 2rem;        // 32px
+$font-size-xl: 2.5rem;      // 40px
+$font-size-2xl: 3rem;       // 48px
+$font-size-3xl: 4.5rem;     // 72px
+$font-size-4xl: 5.5rem;     // 88px
+
+// Line Heights
+$line-height-tight: 1;
+$line-height-snug: 1.15;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.55;
+
+// Letter Spacing
+$letter-spacing-tight: -0.025em;
+$letter-spacing-normal: -0.015em;
+$letter-spacing-wide: 0.145em;
+
+// Spacing Scale
+$spacing-xs: 0.5rem;     // 8px
+$spacing-sm: 1rem;       // 16px
+$spacing-md: 1.5rem;     // 24px
+$spacing-lg: 2rem;       // 32px
+$spacing-xl: 2.5rem;     // 40px
+$spacing-2xl: 3rem;      // 48px
+$spacing-3xl: 4rem;      // 64px
+$spacing-4xl: 5rem;      // 80px
+$spacing-5xl: 6.25rem;   // 100px
+$spacing-6xl: 8.75rem;   // 140px
+
+// Container
+$container-max-width: 1110px;
+$container-padding-mobile: 1rem;
+$container-padding-tablet: 2rem;
+$container-padding-desktop: 0;
+
+// Breakpoints
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-wide: 1200px;
+
+// Transitions
+$transition-fast: 0.2s ease;
+$transition-base: 0.3s ease;
+$transition-slow: 0.5s ease;
+
+// Z-index Scale
+$z-base: 0;
+$z-dropdown: 100;
+$z-sticky: 200;
+$z-fixed: 300;
+$z-modal: 400;

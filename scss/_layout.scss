@@ -1,0 +1,587 @@
+// ============================================
+// LAYOUT - Adam Keyes Portfolio
+// ============================================
+
+// ============================================
+// HEADER & NAVIGATION
+// ============================================
+.header {
+  padding-top: $spacing-md;
+  padding-bottom: $spacing-2xl;
+
+  @include tablet {
+    padding-top: $spacing-lg;
+    padding-bottom: $spacing-3xl;
+  }
+
+  @include desktop {
+    padding-bottom: $spacing-4xl;
+  }
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-md;
+  margin-bottom: $spacing-xl;
+
+  @include tablet {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0;
+    margin-bottom: $spacing-xl;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 $spacing-md;
+  }
+
+  @include desktop {
+    margin-bottom: $spacing-3xl;
+    max-width: 1110px;
+    padding: 0;
+  }
+
+  .logo {
+    text-align: center;
+  }
+
+  .social-links {
+    order: 2;
+
+    @include tablet {
+      order: 0;
+    }
+  }
+}
+
+// ============================================
+// HERO SECTION
+// ============================================
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+
+  @include tablet {
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    text-align: left;
+    gap: $spacing-sm;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  @include desktop {
+    gap: 0;
+    max-width: 1110px;
+  }
+
+  &__image-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: $spacing-lg;
+    width: 100%;
+
+    @include tablet {
+      margin-bottom: 0;
+      flex-shrink: 0;
+      width: auto;
+      margin-left: 20px;  // Mueve todo el wrapper de la imagen a la derecha
+    }
+  }
+
+  &__decoration-ovals {
+    position: absolute;
+    left: -250px;
+    top: 40%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    @include tablet {
+      left: -580px;
+      top: 25%;
+    }
+
+    @include desktop {
+      left: -900px;
+      top: 15%;
+    }
+  }
+
+  &__oval {
+    width: 400px;
+    height: auto;
+    opacity: 0.25;
+    margin-top: -60px;
+
+    @include tablet {
+      width: 350px;
+      margin-top: -78px;
+    }
+
+    @include desktop {
+      width: 500px;
+      margin-top: -78px;
+    }
+
+    // All ovals same size and alignment
+    &--1 { transform: translateX(0); }
+    &--2 { transform: translateX(0); }
+    &--3 { transform: translateX(0); }
+    &--4 { transform: translateX(0); }
+    &--5 { transform: translateX(0); }
+  }
+
+  &__image {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(to bottom, transparent 0%, rgba(36, 36, 36, 0.6) 40%, rgba(36, 36, 36, 0.7) 100%);
+
+    img {
+      width: 174px;
+      height: auto;
+      position: relative;
+      z-index: 2;
+      mix-blend-mode: luminosity;
+
+      @include tablet {
+        width: 280px;
+        margin-left: -30px;
+        left: 114px;
+    
+      }
+
+      @include desktop {
+        width: 445px;
+      }
+    }
+  }
+
+  &__decoration-circle {
+    position: absolute;
+    right: -80px;
+    top: 70%;
+    transform: translateY(-50%);
+    width: 129px;
+    height: 129px;
+    border: 1px solid $color-white;
+    border-radius: 50%;
+    z-index: 3;  // Por delante de la imagen (z-index: 2)
+    pointer-events: none;
+
+    @include tablet {
+      right: -160px;
+      top: 80%;
+    }
+
+    @include desktop {
+      right: 260px;
+      top: 80%;
+    }
+  }
+
+  &__content {
+    width: 100%;
+    padding: 0;
+
+    
+    @include tablet {
+      width: 55%;
+      max-width: none;
+      flex: none;
+      padding: 0;
+      transform: translateX(-40px);
+    }
+
+    @include desktop {
+      padding-top: $spacing-xl;
+      max-width: 700px;  // Ancho para "Nice to meet you!" en una línea
+      transform: none;
+    }
+  }
+
+  &__title {
+    @include heading-xl;
+    margin-bottom: $spacing-md;
+    min-width: 100%;
+    
+    .underline {
+      white-space: nowrap;
+    }
+
+    @include desktop {
+      br {
+        display: none;  // Ocultar saltos forzados, flujo natural
+      }
+    }
+
+    @include tablet {
+      margin-bottom: $spacing-lg;
+    }
+  }
+
+  &__description {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    line-height: 1.6;
+    color: $color-medium-gray;
+    margin: 0 auto $spacing-lg;
+
+    @include tablet {
+      margin: 0 0 $spacing-lg;
+    }
+
+    @include desktop {
+      margin-bottom: $spacing-xl;
+    }
+  }
+
+  &__line {
+    display: block;
+    white-space: nowrap;
+  }
+}
+
+// ============================================
+// SKILLS SECTION
+// ============================================
+.skills {
+  padding: $spacing-2xl 0;
+  border-top: 1px solid $color-white;
+  border-bottom: 1px solid $color-white;
+  text-align: center;
+
+  @include tablet {
+    padding: $spacing-3xl 0;
+    text-align: left;
+    border-bottom: none;
+  }
+
+  @include desktop {
+    padding: $spacing-4xl 0 $spacing-3xl;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-lg;
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+      gap: $spacing-xl $spacing-sm;
+    }
+
+    @include desktop {
+      grid-template-columns: repeat(3, 1fr);
+      gap: $spacing-xl 30px;
+    }
+  }
+}
+
+.skill-item {
+  &__name {
+    @include heading-m;
+    margin-bottom: $spacing-xs;
+  }
+
+  &__experience {
+    font-size: $font-size-base;
+    color: $color-medium-gray;
+    margin: 0;
+  }
+}
+
+// ============================================
+// SECTION OVALS (Between Skills and Projects)
+// ============================================
+.section-ovals {
+  position: relative;
+  height: 80px;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 0;
+  margin-top: -40px;
+  margin-bottom: -20px;
+
+  &__container {
+    position: absolute;
+    right: -200px;  // ← AJUSTAR: más negativo = más a la derecha
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  &__oval {
+    width: 400px;
+    height: auto;
+    opacity: 0.25;
+    transform: scaleX(-1);  // Invertir horizontalmente
+    margin-top: -60px;  // ← AJUSTA AQUÍ: más negativo = más pegados, menos negativo = más separados
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+}
+
+// ============================================
+// PROJECTS SECTION
+// ============================================
+.projects {
+  padding: $spacing-2xl 0;
+
+  @include tablet {
+    padding: $spacing-3xl 0;
+  }
+
+  @include desktop {
+    padding: $spacing-4xl 0;
+  }
+
+  &__header {
+    @include flex-between;
+    margin-bottom: $spacing-xl;
+
+    @include tablet {
+      margin-bottom: $spacing-2xl;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-lg;
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+      gap: $spacing-lg $spacing-md;
+    }
+
+    @include desktop {
+      gap: $spacing-xl 30px;
+    }
+  }
+}
+
+.project-card {
+  &__image {
+    position: relative;
+    margin-bottom: $spacing-md;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      aspect-ratio: 343 / 253;
+      object-fit: cover;
+      transition: transform $transition-base;
+
+      @include tablet {
+        aspect-ratio: 540 / 400;
+      }
+    }
+
+    // Hover effect on image
+    &:hover img {
+      transform: scale(1.05);
+    }
+
+    // Overlay with links - Desktop only
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.75);
+      opacity: 0;
+      transition: opacity $transition-base;
+      pointer-events: none;
+
+      @include desktop {
+        .project-card:hover & {
+          opacity: 1;
+          pointer-events: auto;
+        }
+      }
+    }
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-lg;
+    opacity: 0;
+    transition: opacity $transition-base;
+    z-index: 2;
+
+    @include desktop {
+      .project-card:hover & {
+        opacity: 1;
+      }
+    }
+  }
+
+  &__title {
+    font-size: $font-size-md;
+    font-weight: $font-weight-bold;
+    text-transform: uppercase;
+    margin-bottom: $spacing-xs;
+  }
+
+  &__tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-md;
+
+    li {
+      font-size: $font-size-base;
+      font-weight: $font-weight-medium;
+      text-transform: uppercase;
+      color: $color-medium-gray;
+    }
+  }
+
+  &__links {
+    display: flex;
+    gap: $spacing-lg;
+  }
+}
+
+// ============================================
+// CONTACT SECTION
+// ============================================
+.contact {
+  padding: $spacing-2xl 0;
+  background-color: $color-dark-gray;
+
+  @include tablet {
+    padding: $spacing-3xl 0;
+  }
+
+  @include desktop {
+    padding: $spacing-4xl 0 $spacing-5xl;
+  }
+
+  .container {
+    @include desktop {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: $spacing-3xl;
+    }
+  }
+
+  &__content {
+    text-align: center;
+    margin-bottom: $spacing-xl;
+
+    @include tablet {
+      max-width: 445px;
+      margin: 0 auto $spacing-xl;
+    }
+
+    @include desktop {
+      text-align: left;
+      margin: 0;
+    }
+  }
+
+  &__text {
+    @include body-text;
+    font-size: $font-size-sm;  // 16px - más pequeño
+    margin: $spacing-lg 0 0;
+  }
+
+  &__form {
+    position: relative;
+    
+    @include desktop {
+      max-width: 445px;
+      justify-self: end;
+    }
+
+    .btn {
+      float: right;
+    }
+  }
+
+  &__ovals {
+    position: absolute;
+    left: -200px;
+    bottom: -45px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    @include desktop {
+      left: -1100px;  // ← AJUSTA aquí para desktop
+      bottom: -60px; // ← AJUSTA aquí para desktop
+    }
+  }
+
+  &__ovals-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__oval {
+    width: 400px;
+    height: auto;
+    opacity: 0.25;
+    margin-top: -63px;  // ← AJUSTAR: separación entre óvalos
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+}
+
+// ============================================
+// FOOTER
+// ============================================
+.footer {
+  padding: $spacing-lg 0;
+  background-color: $color-dark-gray;
+
+  @include tablet {
+    padding: $spacing-lg 0 $spacing-xl;
+  }
+
+  .container {
+    @include flex-between;
+    flex-direction: column;
+    gap: $spacing-md;
+
+    @include tablet {
+      flex-direction: row;
+    }
+  }
+
+  &__line {
+    width: 100%;
+    height: 1px;
+    background-color: $color-white;
+    margin-bottom: $spacing-md;
+
+    @include tablet {
+      display: none;
+    }
+  }
+}

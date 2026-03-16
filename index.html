@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adam Keyes - Frontend Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Adam Keyes, a front-end developer based in the UK passionate about building accessible web apps.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER / HERO SECTION
+       ============================================ -->
+  <header class="header">
+    <div class="container">
+      
+      <!-- Navigation - Mobile: Logo + Icons stacked -->
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/" class="logo">adamkeyes</a>
+        
+        <ul class="social-links" role="list">
+          <li>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <img src="assets/icons/github.svg" alt="" width="25" height="24">
+            </a>
+          </li>
+          <li>
+            <a href="#contact" aria-label="Contact">
+              <img src="assets/icons/Shape.svg" alt="" width="25" height="24">
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img src="assets/icons/linklin.svg" alt="" width="25" height="24">
+            </a>
+          </li>
+          <li>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <img src="assets/icons/twitter.svg" alt="" width="25" height="24">
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Hero Content -->
+      <div class="hero">
+        <div class="hero__image-wrapper">
+          <!-- Decorative ovals -->
+          <div class="hero__decoration-ovals" aria-hidden="true">
+            <img src="assets/icons/Oval.svg" alt="" class="hero__oval hero__oval--1">
+            <img src="assets/icons/Oval.svg" alt="" class="hero__oval hero__oval--2">
+            <img src="assets/icons/Oval.svg" alt="" class="hero__oval hero__oval--3">
+            <img src="assets/icons/Oval.svg" alt="" class="hero__oval hero__oval--4">
+            <img src="assets/icons/Oval.svg" alt="" class="hero__oval hero__oval--5">
+          </div>
+          
+          <div class="hero__image">
+            <img src="assets/images/adam.png" alt="Adam Keyes - Frontend Developer" width="174" height="383">
+          </div>
+          
+          <!-- Decorative semicircle -->
+          <div class="hero__decoration-circle" aria-hidden="true"></div>
+        </div>
+        
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Nice to<br>
+            meet you! I'm<br>
+            <span class="underline">Adam Keyes</span>.
+          </h1>
+          
+          <p class="hero__description">
+            <span class="hero__line">Based in the UK, I'm a front-end developer</span>
+            <span class="hero__line">passionate about building accessible web apps</span>
+            <span class="hero__line">that users love.</span>
+          </p>
+          
+          <a href="#contact" class="btn btn--primary">contact me</a>
+        </div>
+      </div>
+      
+    </div>
+  </header>
+
+  <!-- ============================================
+       SKILLS SECTION
+       ============================================ -->
+  <section class="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <h2 id="skills-heading" class="visually-hidden">Skills</h2>
+      
+      <ul class="skills__list" role="list">
+        <li class="skill-item">
+          <h3 class="skill-item__name">HTML</h3>
+          <p class="skill-item__experience">4 Years Experience</p>
+        </li>
+        <li class="skill-item">
+          <h3 class="skill-item__name">CSS</h3>
+          <p class="skill-item__experience">4 Years Experience</p>
+        </li>
+        <li class="skill-item">
+          <h3 class="skill-item__name">Javascript</h3>
+          <p class="skill-item__experience">4 Years Experience</p>
+        </li>
+        <li class="skill-item">
+          <h3 class="skill-item__name">Accessibility</h3>
+          <p class="skill-item__experience">4 Years Experience</p>
+        </li>
+        <li class="skill-item">
+          <h3 class="skill-item__name">React</h3>
+          <p class="skill-item__experience">3 Years Experience</p>
+        </li>
+        <li class="skill-item">
+          <h3 class="skill-item__name">Sass</h3>
+          <p class="skill-item__experience">3 Years Experience</p>
+        </li>
+      </ul>
+      
+    </div>
+  </section>
+
+  <!-- Decorative ovals between sections -->
+  <div class="section-ovals" aria-hidden="true">
+    <div class="section-ovals__container">
+      <img src="assets/icons/Oval.svg" alt="" class="section-ovals__oval">
+      <img src="assets/icons/Oval.svg" alt="" class="section-ovals__oval">
+      <img src="assets/icons/Oval.svg" alt="" class="section-ovals__oval">
+      <img src="assets/icons/Oval.svg" alt="" class="section-ovals__oval">
+      <img src="assets/icons/Oval.svg" alt="" class="section-ovals__oval">
+    </div>
+  </div>
+
+  <!-- ============================================
+       PROJECTS SECTION
+       ============================================ -->
+  <section class="projects" aria-labelledby="projects-heading">
+    <div class="container">
+      
+      <div class="projects__header">
+        <h2 id="projects-heading" class="section-title">Projects</h2>
+        <a href="#contact" class="btn btn--primary">contact me</a>
+      </div>
+      
+      <ul class="projects__grid" role="list">
+        
+        <!-- Project 1 -->
+        <li class="project-card">
+          <div class="project-card__image">
+            <img src="assets/images/porftolio css.png" alt="Design Portfolio preview" width="540" height="400">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--overlay">view project</a>
+              <a href="#" class="btn btn--overlay">view code</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">design portfolio</h3>
+          <ul class="project-card__tech" role="list">
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--project">view project</a>
+            <a href="#" class="btn btn--project">view code</a>
+          </div>
+        </li>
+        
+        <!-- Project 2 -->
+        <li class="project-card">
+          <div class="project-card__image">
+            <img src="assets/images/learning css.png" alt="E-Learning Landing Page preview" width="540" height="400">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--overlay">view project</a>
+              <a href="#" class="btn btn--overlay">view code</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">e-learning landing page</h3>
+          <ul class="project-card__tech" role="list">
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--project">view project</a>
+            <a href="#" class="btn btn--project">view code</a>
+          </div>
+        </li>
+        
+        <!-- Project 3 -->
+        <li class="project-card">
+          <div class="project-card__image">
+            <img src="assets/images/todo web app.png" alt="Todo Web App preview" width="540" height="400">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--overlay">view project</a>
+              <a href="#" class="btn btn--overlay">view code</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">todo web app</h3>
+          <ul class="project-card__tech" role="list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--project">view project</a>
+            <a href="#" class="btn btn--project">view code</a>
+          </div>
+        </li>
+        
+        <!-- Project 4 -->
+        <li class="project-card">
+          <div class="project-card__image">
+            <img src="assets/images/entertainment.png" alt="Entertainment Web App preview" width="540" height="400">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--overlay">view project</a>
+              <a href="#" class="btn btn--overlay">view code</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">entertainment web app</h3>
+          <ul class="project-card__tech" role="list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--project">view project</a>
+            <a href="#" class="btn btn--project">view code</a>
+          </div>
+        </li>
+        
+        <!-- Project 5 -->
+        <li class="project-card">
+          <div class="project-card__image">
+            <img src="assets/images/memory.png" alt="Memory Game preview" width="540" height="400">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--overlay">view project</a>
+              <a href="#" class="btn btn--overlay">view code</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">memory game</h3>
+          <ul class="project-card__tech" role="list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--project">view project</a>
+            <a href="#" class="btn btn--project">view code</a>
+          </div>
+        </li>
+        
+        <!-- Project 6 -->
+        <li class="project-card">
+          <div class="project-card__image">
+            <img src="assets/images/art gallery.png" alt="Art Gallery Showcase preview" width="540" height="400">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--overlay">view project</a>
+              <a href="#" class="btn btn--overlay">view code</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">art gallery showcase</h3>
+          <ul class="project-card__tech" role="list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="#" class="btn btn--project">view project</a>
+            <a href="#" class="btn btn--project">view code</a>
+          </div>
+        </li>
+        
+      </ul>
+      
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section id="contact" class="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      
+      <div class="contact__content">
+        <h2 id="contact-heading" class="section-title">Contact</h2>
+        <p class="contact__text">
+          I would love to hear about your project and<br>
+          how I could help. Please fill in the form, and<br>
+          I'll get back to you as soon as possible.
+        </p>
+      </div>
+      
+      <form class="contact__form" action="#" method="POST" novalidate>
+        <div class="form-group">
+          <label for="name" class="visually-hidden">Name</label>
+          <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            placeholder="NAME" 
+            required
+            autocomplete="name"
+          >
+          <span class="form-error">Sorry, invalid format here</span>
+        </div>
+        
+        <div class="form-group">
+          <label for="email" class="visually-hidden">Email</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="EMAIL" 
+            required
+            autocomplete="email"
+          >
+          <span class="form-error">Sorry, invalid format here</span>
+        </div>
+        
+        <div class="form-group">
+          <label for="message" class="visually-hidden">Message</label>
+          <textarea 
+            id="message" 
+            name="message" 
+            placeholder="MESSAGE" 
+            rows="4" 
+            required
+          ></textarea>
+          <span class="form-error">Sorry, invalid format here</span>
+        </div>
+        
+        <!-- Decorative ovals -->
+        <div class="contact__ovals" aria-hidden="true">
+          <div class="contact__ovals-container">
+            <img src="assets/icons/Oval.svg" alt="" class="contact__oval">
+            <img src="assets/icons/Oval.svg" alt="" class="contact__oval">
+            <img src="assets/icons/Oval.svg" alt="" class="contact__oval">
+            <img src="assets/icons/Oval.svg" alt="" class="contact__oval">
+            <img src="assets/icons/Oval.svg" alt="" class="contact__oval">
+          </div>
+        </div>
+        
+        <button type="submit" class="btn btn--primary">send message</button>
+      </form>
+      
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      
+      <div class="footer__line"></div>
+      
+      <a href="/" class="logo">adamkeyes</a>
+      
+      <ul class="social-links" role="list">
+        <li>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <img src="assets/icons/github.svg" alt="" width="25" height="24">
+          </a>
+        </li>
+        <li>
+          <a href="#contact" aria-label="Contact">
+            <img src="assets/icons/Shape.svg" alt="" width="25" height="24">
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <img src="assets/icons/linklin.svg" alt="" width="25" height="24">
+          </a>
+        </li>
+        <li>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+            <img src="assets/icons/twitter.svg" alt="" width="25" height="24">
+          </a>
+        </li>
+      </ul>
+      
+    </div>
+  </footer>
+
+</body>
+</html>

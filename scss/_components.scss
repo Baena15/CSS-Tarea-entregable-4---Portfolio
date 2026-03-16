@@ -1,0 +1,145 @@
+// ============================================
+// COMPONENTS - Adam Keyes Portfolio
+// ============================================
+
+// Logo
+.logo {
+  font-size: $font-size-base;
+  font-weight: $font-weight-bold;
+  letter-spacing: $letter-spacing-tight;
+  color: $color-white;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-accent;
+  }
+
+  @include tablet {
+    font-size: $font-size-md;
+  }
+}
+
+// Social Links
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+
+  @include tablet {
+    gap: $spacing-lg;
+  }
+
+  a {
+    display: block;
+    transition: transform $transition-fast, filter $transition-fast;
+
+    img {
+      width: 20px;
+      height: 20px;
+
+      @include tablet {
+        width: 24px;
+        height: 24px;
+      }
+    }
+
+    &:hover {
+      transform: translateY(-2px);
+      filter: brightness(0) saturate(100%) invert(83%) sepia(16%) saturate(1262%) hue-rotate(88deg) brightness(96%) contrast(87%);
+    }
+  }
+}
+
+// Buttons
+.btn {
+  display: inline-block;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-bold;
+  letter-spacing: $letter-spacing-wide;
+  text-transform: uppercase;
+  color: $color-white;
+  padding-bottom: $spacing-xs;
+  border: none;
+  border-bottom: 2px solid $color-accent;
+  background: transparent;
+  cursor: pointer;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-accent;
+  }
+
+  // Button variants
+  &--primary {
+    // Default style
+  }
+
+  &--overlay {
+    border-bottom: 2px solid $color-accent;
+    
+    &:hover {
+      color: $color-accent;
+    }
+  }
+
+  &--project {
+    margin-right: $spacing-lg;
+    
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+}
+
+// Form Elements
+.form-group {
+  position: relative;
+  margin-bottom: $spacing-md;
+
+  input,
+  textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid $color-white;
+    padding: $spacing-sm 0 $spacing-md;
+    color: $color-white;
+    font-size: $font-size-base;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-tight;
+    text-transform: uppercase;
+    outline: none;
+    transition: border-color $transition-fast;
+
+    &::placeholder {
+      color: rgba($color-white, 0.5);
+    }
+
+    &:focus {
+      border-bottom-color: $color-accent;
+    }
+
+    &:invalid:not(:placeholder-shown) {
+      border-bottom-color: #ff6f5b;
+    }
+  }
+
+  textarea {
+    resize: none;
+    min-height: 100px;
+  }
+}
+
+.form-error {
+  display: none;
+  position: absolute;
+  right: 0;
+  bottom: -$spacing-sm;
+  font-size: $font-size-xs;
+  color: #ff6f5b;
+
+  input:invalid:not(:placeholder-shown) + &,
+  textarea:invalid:not(:placeholder-shown) + & {
+    display: block;
+  }
+}
